@@ -1,0 +1,56 @@
+{
+  "mcpServers": {
+    "orchestrator-assistant": {
+      "transport": "streamable-http",
+      "host": "http://127.0.0.1:3001/mcp",
+      "tools": [
+        {
+          "name": "cnc_sixsigma_assistant",
+          "description": "Unified assistant for CNC and Six Sigma queries"
+        },
+        {
+          "name": "cnc_assistant",
+          "description": "Direct CNC agent queries"
+        },
+        {
+          "name": "sixsigma_assistant",
+          "description": "Direct Six Sigma agent queries"
+        },
+        {
+          "name": "webscraper_agent",
+          "description": "Direct Web Scraper agent queries"
+        },
+        {
+          "name": "cycletime_agent",
+          "description": "Agent for dynamically prefiltering CNC date-based queries"
+        },
+        {
+          "name": "oee_agent",
+          "description": "Direct OEE analysis agent queries"
+        }
+      ],
+      "prompts": [
+        {
+          "name": "CNC System Prompt",
+          "description": "System prompt for CNC agent"
+        },
+        {
+          "name": "Six Sigma System Prompt",
+          "description": "System prompt for Six Sigma agent"
+        },
+        {
+          "name": "Web Scraper System Prompt",
+          "description": "System prompt for Web Scraper agent"
+        },
+        {
+          "name": "Cycletime System Prompt",
+          "description": "System prompt for Cycletime agent"
+        },
+        {
+          "name": "OEE System Prompt",
+          "description": "System prompt for OEE agent"
+        }
+      ]
+    }
+  }
+}
